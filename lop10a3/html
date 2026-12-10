@@ -1,40 +1,19 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>Thanh xuân lớp 10</title>
+    <title>Ảnh kỷ niệm lớp 10</title>
 </head>
-
 <body bgcolor="#F8F3ED">
-
 <center>
+    <h1>ẢNH KỶ NIỆM LỚP 10</h1>
 
-    <h1>THANH XUÂN LỚP 10</h1>
+    <img src="anh1.jpg" alt="Giờ sinh hoạt lớp" width="300">
+    <img src="anh2.jpg" alt="Liên hoan lớp" width="300">
+    <img src="anh3.jpg" alt="Kỷ niệm dưới mái trường" width="300">
 
-    <h3>A little piece of our youth</h3>
-
-    <p>
-        Tôi rất trân quý những kỉ niệm về năm lớp 10
-        cùng những người bạn đáng yêu này.
-    </p>
-
-    <br>
-
-    <img src="anh1.jpg" width="300">
-    <p>Những ngày đầu tiên</p>
-
-    <img src="anh2.jpg" width="300">
-    <p>Khoảnh khắc bên bạn bè</p>
-
-    <img src="anh3.jpg" width="300">
-    <p>Những kỷ niệm đáng nhớ</p>
-
-    <br>
-
-    <a href="index.html">Về trang chọn kỷ niệm</a>
-
+    <br><br>
+    <a href="index.html">Quay về trang chủ</a>
 </center>
-
 </body>
 </html>
